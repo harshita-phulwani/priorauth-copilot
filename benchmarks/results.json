@@ -1,0 +1,48 @@
+{
+  "notes": 9000,
+  "share_that_should_be_approved": 0.1834,
+  "copilot": {
+    "accuracy": 1.0,
+    "wrongly_approved": 0.0,
+    "approvals_found": 1.0
+  },
+  "keyword": {
+    "accuracy": 0.4241,
+    "wrongly_approved": 0.7053,
+    "approvals_found": 1.0
+  },
+  "three_way_accuracy": 1.0,
+  "citations_that_match_the_note": 1.0,
+  "challenge": {
+    "phrases": 40,
+    "right": 18,
+    "false_support": [
+      "He tells me the lumbar pain has completely resolved.",
+      "PT 12.1 sec, INR 1.0.",
+      "Physical therapy: not yet.",
+      "We talked about physical therapy; she is thinking it over.",
+      "Allergic to ibuprofen.",
+      "NSAIDs are contraindicated given her kidney disease.",
+      "Cannot rule out cauda equina.",
+      "RA sat 97% on room air.",
+      "Rheumatoid arthritis was considered and excluded.",
+      "Free of active infection.",
+      "Pneumonia in 2015, fully recovered.",
+      "Sleep study cancelled by the patient."
+    ],
+    "missed_support": [
+      "Back pain, low, radiating to the left thigh.",
+      "Advil daily for a month.",
+      "No relief from naproxen.",
+      "No improvement despite diclofenac.",
+      "Quantiferon came back negative.",
+      "IGRA negative.",
+      "Underwent PSG last month.",
+      "Falls asleep at his desk most afternoons."
+    ],
+    "other_mistakes": [
+      "TB test was not negative.",
+      "Denies daytime sleepiness but his wife disagrees."
+    ]
+  }
+}
