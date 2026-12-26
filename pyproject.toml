@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "priorauth-copilot"
+version = "0.1.0"
+description = "Checks clinical notes against payer policy, cites the evidence and escalates when unsure."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Harshita Phulwani" }]
+keywords = ["healthcare", "prior-authorization", "clinical-nlp", "explainable-ai"]
+dependencies = []
+
+[project.scripts]
+priorauth-copilot = "priorauth.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harshita-phulwani/priorauth-copilot"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+priorauth = ["data/*", "web/*"]
