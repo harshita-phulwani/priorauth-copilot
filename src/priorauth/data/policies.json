@@ -1,0 +1,38 @@
+{
+  "note": "Invented policies for demonstration. They do not come from any payer.",
+  "policies": {
+    "lumbar-mri": {
+      "title": "MRI of the lumbar spine",
+      "any": [
+        {"id": "red-flag", "text": "A red-flag symptom is present", "concept": "red_flag"},
+        {"id": "failed-care", "text": "Conservative care failed", "all": [
+          {"id": "pain", "text": "Low back pain for at least 6 weeks", "concept": "back_pain", "min_weeks": 6},
+          {"id": "therapy", "text": "At least 6 weeks of physical therapy", "concept": "physical_therapy", "min_weeks": 6},
+          {"id": "nsaid", "text": "An anti-inflammatory drug was tried", "concept": "nsaid"}
+        ]}
+      ]
+    },
+    "biologic-ra": {
+      "title": "Biologic therapy for rheumatoid arthritis",
+      "all": [
+        {"id": "diagnosis", "text": "Rheumatoid arthritis is diagnosed", "concept": "rheumatoid_arthritis"},
+        {"id": "methotrexate", "text": "Methotrexate for at least 12 weeks", "concept": "methotrexate", "min_weeks": 12},
+        {"id": "tb", "text": "Tuberculosis screening is negative", "concept": "tb_negative"},
+        {"id": "infection", "text": "No active infection", "absent": "active_infection"}
+      ]
+    },
+    "cpap": {
+      "title": "CPAP device for sleep apnea",
+      "all": [
+        {"id": "study", "text": "A sleep study was done", "concept": "sleep_study"},
+        {"id": "severity", "text": "AHI of 15 or more, or 5 or more with a related condition", "any": [
+          {"id": "ahi-15", "text": "AHI is at least 15", "measure": "ahi", "min": 15},
+          {"id": "ahi-5", "text": "AHI is at least 5 with a related condition", "all": [
+            {"id": "ahi-low", "text": "AHI is at least 5", "measure": "ahi", "min": 5},
+            {"id": "comorbid", "text": "Hypertension or daytime sleepiness", "concept": "apnea_comorbidity"}
+          ]}
+        ]}
+      ]
+    }
+  }
+}
